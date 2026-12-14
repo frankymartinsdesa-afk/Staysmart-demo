@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b24">
+  <meta name="description" content="StaySmart — une expérience d'accueil numérique pour les voyageurs. Démonstration fictive.">
+  <title>StaySmart — Maison des Érables</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23102b24'/%3E%3Cpath d='M25 67 50 25 75 67H25Z' fill='%23b7f34a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="demo-ribbon">DÉMONSTRATION — ÉTABLISSEMENT ET INFORMATIONS FICTIFS</div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="StaySmart accueil"><span class="brand-mark">S</span><span>StaySmart</span></a>
+    <a class="top-link" href="#infos">Infos pratiques <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> VOTRE SÉJOUR COMMENCE ICI</p>
+        <p class="hero-kicker">Bienvenue à la</p>
+        <h1>Maison<br><em>des Érables.</em></h1>
+        <p class="hero-intro">Posez vos valises, respirez… On vous a préparé tout ce qu’il faut pour profiter pleinement de votre escapade.</p>
+        <a class="primary-btn" href="#explore">Découvrir mon séjour <span>↓</span></a>
+        <div class="hero-meta"><span>⌁ Ardennes belges</span><span>·</span><span>Votre guide de séjour</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration d'une maison contemporaine nichée dans la forêt">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="house"><div class="roof"></div><div class="house-body"><div class="window"></div><div class="door"></div></div></div>
+        <div class="tree tree-one"></div><div class="tree tree-two"></div><div class="tree tree-three"></div>
+        <div class="art-caption"><span>01 / 04</span><span>LE CALME VOUS ATTEND</span></div>
+      </div>
+    </section>
+
+    <section class="welcome-strip">
+      <div><span class="strip-icon">✳</span><p><strong>Déconnectez.</strong> Ici, le temps ralentit.</p></div>
+      <span class="strip-note">VOTRE PARENTHÈSE NATURE</span>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading">
+        <div><p class="eyebrow">TOUT À PORTÉE DE MAIN</p><h2>Explorez votre séjour.</h2></div>
+        <p class="section-desc">Les petites infos utiles et les bonnes idées, réunies au même endroit.</p>
+      </div>
+      <div class="quick-grid">
+        <a class="quick-card card-dark" href="#balades"><span class="quick-icon">↗</span><span class="card-index">01</span><h3>Balades<br>& nature</h3><span class="card-action">Prendre l’air <b>→</b></span></a>
+        <a class="quick-card card-lime" href="#restaurants"><span class="quick-icon">⌁</span><span class="card-index">02</span><h3>Restaurants<br>& saveurs</h3><span class="card-action">Trouver une table <b>→</b></span></a>
+        <a class="quick-card card-sand" href="#maison"><span class="quick-icon">⌂</span><span class="card-index">03</span><h3>La maison<br>& ses équipements</h3><span class="card-action">Tout découvrir <b>→</b></span></a>
+        <a class="quick-card card-outline" href="#infos"><span class="quick-icon">✳</span><span class="card-index">04</span><h3>Infos<br>pratiques</h3><span class="card-action">Wi-Fi & contacts <b>→</b></span></a>
+      </div>
+    </section>
+
+    <section class="feature-section" id="maison">
+      <div class="feature-art"><div class="feature-orbit"></div><div class="tub"><span>✳</span></div><div class="feature-label">MOMENT<br>POUR SOI</div></div>
+      <div class="feature-copy">
+        <p class="eyebrow">LE PETIT PLUS DU SÉJOUR</p><h2>Un bain nordique.<br><em>Et le monde s’arrête.</em></h2>
+        <p>Profitez d’un moment de détente en plein air. Quelques conseils pour préparer votre bain et savourer cette parenthèse.</p>
+        <button class="text-btn" data-open="bath">Découvrir le bain nordique <span>↗</span></button>
+        <div class="feature-divider"></div>
+        <div class="mini-feature"><span class="mini-icon">♨</span><div><strong>La plancha vous attend aussi</strong><p>Nos conseils pour un repas convivial en extérieur.</p><button class="inline-btn" data-open="plancha">Voir les conseils →</button></div></div>
+      </div>
+    </section>
+
+    <section class="section recommendations">
+      <div class="section-heading">
+        <div><p class="eyebrow">NOS IDÉES POUR VOUS</p><h2>Le coin des découvertes.</h2></div>
+        <p class="section-desc">Quelques inspirations pour profiter des environs. Exemples fictifs à personnaliser.</p>
+      </div>
+      <div class="recommend-grid">
+        <article class="recommend-card" id="balades"><div class="recommend-visual forest"><span>EN PLEINE NATURE</span><b>↗</b></div><div class="recommend-body"><p class="eyebrow">BALADES</p><h3>Le sentier des Sous-Bois</h3><p>Une promenade imaginaire entre arbres et clairières, à adapter selon vos envies.</p><span class="tag">Exemple fictif · 1 h 30</span></div></article>
+        <article class="recommend-card" id="restaurants"><div class="recommend-visual table"><span>À TABLE !</span><b>↗</b></div><div class="recommend-body"><p class="eyebrow">RESTAURANTS</p><h3>La Table du Moulin</h3><p>Une adresse fictive pour illustrer vos recommandations gourmandes.</p><span class="tag">Exemple fictif · Cuisine locale</span></div></article>
+      </div>
+    </section>
+
+    <section class="info-section" id="infos">
+      <div class="info-intro"><p class="eyebrow">LES ESSENTIELS</p><h2>Tout est<br><em>plus simple.</em></h2><p>Les informations utiles, disponibles à tout moment pendant votre séjour.</p></div>
+      <div class="info-list">
+        <div class="info-row"><div class="info-symbol">⌁</div><div class="info-content"><h3>Wi-Fi</h3><p>Réseau et code de démonstration uniquement.</p><div class="wifi-demo"><span>Réseau : <strong>STAYSMART-DEMO</strong></span><span>Code : <strong>BIENVENUE-DEMO</strong></span></div></div><span class="info-arrow">✓</span></div>
+        <div class="info-row"><div class="info-symbol">⌂</div><div class="info-content"><h3>Équipements</h3><p>Tout le nécessaire pour un séjour confortable : cuisine équipée, terrasse, espace détente et plancha.</p></div><button class="round-btn" data-open="equipment" aria-label="Détails équipements">↗</button></div>
+        <div class="info-row"><div class="info-symbol">◷</div><div class="info-content"><h3>Arrivée & départ</h3><p>Horaires et consignes à personnaliser par l’établissement.</p></div><button class="round-btn" data-open="schedule" aria-label="Détails arrivée et départ">↗</button></div>
+        <div class="info-row"><div class="info-symbol">♡</div><div class="info-content"><h3>Besoin d’aide ?</h3><p>Les coordonnées de votre hôte seront affichées ici sur la version personnalisée.</p></div><span class="info-arrow">→</span></div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">PROFITEZ DE CHAQUE INSTANT</p><h2>Vous êtes chez vous.<br><em>Profitez, tout simplement.</em></h2><a href="#home" class="closing-link">Revenir en haut ↑</a>
+      <div class="closing-brand">StaySmart<span>·</span></div>
+    </section>
+  </main>
+  <footer><span>© StaySmart — Prototype de démonstration</span><span>Une expérience fictive, imaginée pour vous.</span></footer>
+
+  <dialog id="detail-dialog" class="detail-dialog"><button class="dialog-close" aria-label="Fermer">×</button><p class="eyebrow" id="dialog-eyebrow">À DÉCOUVRIR</p><h2 id="dialog-title">Un peu plus de détails</h2><div id="dialog-copy"></div><p class="dialog-note">Contenu d’exemple — à valider et personnaliser par chaque établissement.</p></dialog>
+</body>
+</html>
